@@ -1,1 +1,15 @@
-{"meldingen":[],"kazerne":{"naam":"Kazerne Vlaardingen","lat":51.9087,"lon":4.3311},"centrum":{"lat":51.9125,"lon":4.342},"status":{"ok":null}}
+{
+ "meldingen": [],
+ "kazerne": {
+  "naam": "Kazerne Vlaardingen (Hoogstad)",
+  "lat": 51.91712,
+  "lon": 4.33746
+ },
+ "centrum": {
+  "lat": 51.9125,
+  "lon": 4.342
+ },
+ "status": {
+  "ok": null
+ }
+}
