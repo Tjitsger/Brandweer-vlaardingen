@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brandweer Vlaardingen live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="titel">
+    <svg viewBox="0 0 24 24" class="logo" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3-1-3 0-6 1-9.5z"/></svg>
+    <div>
+      <h1>Brandweer Vlaardingen</h1>
+      <p id="status" class="status">Verbinden…</p>
+    </div>
+  </div>
+  <div class="cijfers">
+    <div><b id="nVandaag">0</b><span>vandaag</span></div>
+    <div><b id="nWeek">0</b><span>7 dagen</span></div>
+    <div><b id="nActief">0</b><span>nu actief</span></div>
+  </div>
+</header>
+<main>
+  <div id="kaart" role="region" aria-label="Kaart van Vlaardingen"></div>
+  <aside>
+    <div class="lijstkop">
+      <h2>Uitrukken</h2>
+      <label class="geluid"><input type="checkbox" id="geluid"> Geluid bij alarm</label>
+    </div>
+    <ol id="lijst"><li class="leeg">Nog geen meldingen ontvangen. Nieuwe alarmeringen verschijnen hier direct.</li></ol>
+    <p class="noot">Locatie van het voertuig is een <b>schatting</b>: de route vanaf de kazerne, afgezet tegen de tijd sinds alarmering. Echte GPS-posities van hulpdiensten zijn niet openbaar. Bron: P2000.</p>
+  </aside>
+</main>
+<script src="leaflet/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

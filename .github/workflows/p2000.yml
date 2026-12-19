@@ -1,0 +1,29 @@
+name: P2000 ophalen
+
+on:
+  schedule:
+    - cron: '0 * * * *'      # elk uur een nieuwe run; elke run pollt ±55 min
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: p2000
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 62
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Git-identiteit
+        run: |
+          git config user.name "p2000-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Feed pollen en uitrukken opslaan
+        run: node scripts/poll.js 55
